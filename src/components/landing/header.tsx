@@ -36,8 +36,8 @@ export default function Header() {
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2 font-bold text-lg">
-          <Mountain className="h-6 w-6 text-primary" />
-          <span className="font-headline text-primary">Granite Mesa</span>
+          <Mountain className="h-6 w-6 text-secondary" />
+          <span className="font-headline text-secondary">Nabas Rock Stone</span>
         </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
           {navItems.map((item) => (
@@ -57,7 +57,7 @@ export default function Header() {
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
+                <Menu className="h-6 w-6 text-secondary" />
                 <span className="sr-only">Abrir menú</span>
               </Button>
             </SheetTrigger>
@@ -65,7 +65,7 @@ export default function Header() {
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2 font-bold text-lg" onClick={() => setIsMobileMenuOpen(false)}>
                   <Mountain className="h-6 w-6 text-primary" />
-                  <span className="font-headline text-primary">Granite Mesa</span>
+                  <span className="font-headline text-primary">Nabas Rock Stone</span>
                 </Link>
                 <nav className="flex flex-col gap-4">
                   {navItems.map((item) => (

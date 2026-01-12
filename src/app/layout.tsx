@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Granite Mesa Landing',
+  title: 'Nabas Rock Stone',
   description: 'Especialistas en la instalación de piedras para mesones.',
 };
 
