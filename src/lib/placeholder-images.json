@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A beautiful modern kitchen with a large stone countertop island.",
+      "imageUrl": "https://images.unsplash.com/photo-1682888813913-e13f18692019?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxraXRjaGVuJTIwY291bnRlcnRvcHxlbnwwfHx8fDE3NjgyNDA2OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen countertop"
+    },
+    {
+      "id": "service-granite",
+      "description": "A slab of polished granite showing its natural texture.",
+      "imageUrl": "https://images.unsplash.com/photo-1706222125648-ad738b7af948?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxncmFuaXRlJTIwc2xhYnxlbnwwfHx8fDE3NjgyNDA2OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "granite slab"
+    },
+    {
+      "id": "service-marble",
+      "description": "A slab of elegant white marble with grey veining.",
+      "imageUrl": "https://images.unsplash.com/photo-1705236930574-e1de8a201e37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYXJibGUlMjBzbGFifGVufDB8fHx8MTc2ODI0MDY5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "marble slab"
+    },
+    {
+      "id": "service-quartz",
+      "description": "A clean, white quartz countertop with subtle patterns.",
+      "imageUrl": "https://images.unsplash.com/photo-1737272148205-edb3658d1877?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxxdWFydHolMjBzbGFifGVufDB8fHx8MTc2ODI0MDY5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "quartz slab"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Modern kitchen with a dark stone countertop.",
+      "imageUrl": "https://images.unsplash.com/photo-1556037843-347ddff9f4b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxraXRjaGVuJTIwY291bnRlcnRvcHxlbnwwfHx8fDE3NjgyNDA2OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen countertop"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Luxury bathroom with a double marble vanity.",
+      "imageUrl": "https://images.unsplash.com/photo-1656646523409-46f291d67d2a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiYXRocm9vbSUyMHZhbml0eXxlbnwwfHx8fDE3NjgxODA4OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bathroom vanity"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Close-up detail of a waterfall edge on a kitchen island.",
+      "imageUrl": "https://images.unsplash.com/photo-1722718799273-d5dfa9da7cb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdG9uZSUyMGRldGFpbHxlbnwwfHx8fDE3NjgyNDA2OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stone detail"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A bright, open-plan kitchen featuring a white quartz countertop.",
+      "imageUrl": "https://images.unsplash.com/photo-1592506119503-c0b18879bd5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2ODE3MzU5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Classic bathroom design with a dark granite countertop.",
+      "imageUrl": "https://images.unsplash.com/photo-1760067537877-dd4d2722c649?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjbGFzc2ljJTIwYmF0aHJvb218ZW58MHx8fHwxNzY4MjQwNjkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "classic bathroom"
+    },
+    {
+      "id": "gallery-6",
+      "description": "An outdoor kitchen area with a durable granite work surface.",
+      "imageUrl": "https://images.unsplash.com/photo-1708058459213-afee744f6f5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b3V0ZG9vciUyMGtpdGNoZW58ZW58MHx8fHwxNzY4MjQwNjkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "outdoor kitchen"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Portrait of a happy female customer.",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1595514191830-3e96a518989b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4MjM5NDQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Portrait of a professional male client.",
+      "imageUrl": "https://images.unsplash.com/photo-1619801629168-3835adcafd74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjbGllbnQlMjBwaG90b3xlbnwwfHx8fDE3NjgyNDA2OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "client photo"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Portrait of a smiling woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXBweSUyMGN1c3RvbWVyfGVufDB8fHx8MTc2ODIyMDkwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy customer"
+    },
+    {
+      "id": "map",
+      "description": "A map showing a location pin for the service area.",
+      "imageUrl": "https://images.unsplash.com/photo-1542909359-544eb870c007?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsb2NhdGlvbiUyMG1hcHxlbnwwfHx8fDE3NjgyNDA2OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "location map"
+    }
+  ]
 }
